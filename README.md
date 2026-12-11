@@ -14,16 +14,18 @@
 
 ```javascript
 const miriam = {
-    ruolo: "Studentessa Ingegneria Informatica",
-    anno: "3° anno",
+    ruolo: "Software Developer",
+    laurea: "Ingegneria Informatica 🎓",
+    stackPreferito: ["Java", "Spring Boot", "Angular"],
     passioni: ["Sviluppo Software", "Nuove Tecnologie", "Codice Pulito"],
+    disponibilità: "Aperta a nuove opportunità lavorative 💼",
     motto: "☕ Buon codice + Buon caffè = Felicità"
 };
 ```
 
 💡 Mi piace creare soluzioni eleganti a problemi complessi  
 📚 Sempre alla ricerca di nuove sfide per crescere  
-🎯 Obiettivo: diventare una sviluppatrice full-stack completa
+🎯 Obiettivo: crescere come sviluppatrice full-stack Java & Angular in un team professionale
 
 ---
 
@@ -31,27 +33,30 @@ const miriam = {
 
 <div align="center">
 
-### Linguaggi
+### Backend
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 ### Frontend
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Ionic](https://img.shields.io/badge/Ionic-007ACC?style=for-the-badge&logo=ionic&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+### Altri Linguaggi
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Database
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-DD0031?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logoColor=white)
 
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-47A248?style=for-the-badge&logo=eclipse&logoColor=white)
-
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 
 </div>
 
@@ -68,10 +73,11 @@ const miriam = {
 
 ## 🎯 Attualmente Sto...
 
+- 💼 Cercando un ruolo come sviluppatrice Java / Full-Stack (Spring Boot + Angular)
+- 🌱 Approfondendo l'ecosistema Spring (Spring Security, Spring Data JPA)
+- 🌐 Costruendo progetti full-stack con Spring Boot e Angular
 - 📖 Approfondendo i design patterns in Java
-- 🌐 Costruendo progetti full-stack con Angular
-- 🧠 Studiando algoritmi e strutture dati
-- 💻 Contribuendo a progetti open source
+
 
 ---
 
